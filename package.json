@@ -1,0 +1,24 @@
+{
+  "name": "relay-board",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "test": "node smoke.cjs"
+  },
+  "dependencies": {
+    "next": "16.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "@types/react": "19.2.5",
+    "@types/node": "22.10.2",
+    "@types/react-dom": "19.2.5",
+    "playwright": "^1.55.0"
+  }
+}
